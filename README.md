@@ -1,4 +1,4 @@
-## Hi there 👋
+## DATA4500spring2026
 
 <!--
 **NickRamoso/NickRamoso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
